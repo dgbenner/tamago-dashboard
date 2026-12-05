@@ -1,10 +1,10 @@
 {
-  "takenAt": "2026-12-04T13:27:00-06:00",
+  "takenAt": "2026-12-05T12:57:00-06:00",
   "source": {
     "repo": "dgbenner/tamago",
     "branch": "main",
-    "commit": "277a485",
-    "commitDate": "2026-11-25T14:16:51-06:00"
+    "commit": "40cbf4c",
+    "commitDate": "2026-12-05T08:17:49-06:00"
   },
   "languages": [
     {
@@ -296,6 +296,23 @@
   ],
   "deploys": [
     {
+      "number": 75,
+      "name": "Urchin",
+      "date": "2026-12-05T08:17:49-06:00",
+      "commit": "40cbf4c",
+      "changes": [
+        "Version Urchin (deploy 75)",
+        "Lowercase first word on English sentence chips (QT06)"
+      ],
+      "changesHidden": 0,
+      "test": {
+        "result": "passed",
+        "tests": 318,
+        "passed": 318,
+        "failed": 0
+      }
+    },
+    {
       "number": 74,
       "name": "Tapir",
       "date": "2026-11-25T14:16:51-06:00",
@@ -492,42 +509,24 @@
         "passed": null,
         "failed": null
       }
-    },
-    {
-      "number": 65,
-      "name": "Koala",
-      "date": "2026-11-20T08:00:58-06:00",
-      "commit": "1141dbc",
-      "changes": [
-        "Danish: app wiring (Developer only), titles to the copy rule, icons, by-ear decision",
-        "Danish Part 1: apply Fable's review",
-        "Danish (da) Part 1: content build on lang/danish"
-      ],
-      "changesHidden": 0,
-      "test": {
-        "result": "cancelled",
-        "tests": null,
-        "passed": null,
-        "failed": null
-      }
     }
   ],
   "health": {
     "fullSuite": {
       "result": "passed",
-      "startedAt": "2026-11-25T20:18:41Z",
-      "finishedAt": "2026-11-25T20:39:58Z",
-      "durationSeconds": 1277,
+      "startedAt": "2026-12-05T14:19:51Z",
+      "finishedAt": "2026-12-05T14:45:39Z",
+      "durationSeconds": 1548,
       "tests": 318,
       "passed": 318,
       "failed": 0,
       "skipped": 0,
-      "commit": "277a485",
+      "commit": "40cbf4c",
       "deploy": {
-        "number": 74,
-        "name": "Tapir"
+        "number": 75,
+        "name": "Urchin"
       },
-      "runsRecorded": 17,
+      "runsRecorded": 18,
       "stoppedAt": null
     },
     "auditNote": {
@@ -542,12 +541,6 @@
   },
   "activity": {
     "days": [
-      {
-        "date": "2026-11-21",
-        "commits": 15,
-        "pushes": 0,
-        "deploys": 0
-      },
       {
         "date": "2026-11-22",
         "commits": 28,
@@ -625,11 +618,17 @@
         "commits": 0,
         "pushes": 0,
         "deploys": 0
+      },
+      {
+        "date": "2026-12-05",
+        "commits": 2,
+        "pushes": 0,
+        "deploys": 1
       }
     ],
     "firstCommit": "2026-11-07T08:41:36-06:00",
-    "commitsTotal": 417,
-    "deploysTotal": 74,
+    "commitsTotal": 419,
+    "deploysTotal": 75,
     "reviewsApplied": [
       {
         "date": "2026-11-19T21:12:12-06:00",
@@ -1071,6 +1070,20 @@
       },
       {
         "date": "2026-12-04",
+        "lessons": {
+          "fr": 3399,
+          "es": 3048,
+          "de": 3192,
+          "it": 2837,
+          "pt": 2758,
+          "nl": 2018,
+          "pl": 3107,
+          "da": 1995,
+          "sv": 2081
+        }
+      },
+      {
+        "date": "2026-12-05",
         "lessons": {
           "fr": 3399,
           "es": 3048,
