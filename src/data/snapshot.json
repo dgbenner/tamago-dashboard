@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-27T11:06:00-06:00",
+  "takenAt": "2026-12-28T15:06:00-06:00",
   "source": {
     "repo": "dgbenner/tamago",
     "branch": "main",
@@ -540,12 +540,6 @@
   "activity": {
     "days": [
       {
-        "date": "2026-12-14",
-        "commits": 0,
-        "pushes": 0,
-        "deploys": 0
-      },
-      {
         "date": "2026-12-15",
         "commits": 0,
         "pushes": 0,
@@ -619,6 +613,12 @@
       },
       {
         "date": "2026-12-27",
+        "commits": 0,
+        "pushes": 0,
+        "deploys": 0
+      },
+      {
+        "date": "2026-12-28",
         "commits": 0,
         "pushes": 0,
         "deploys": 0
@@ -1390,6 +1390,20 @@
       },
       {
         "date": "2026-12-27",
+        "lessons": {
+          "fr": 3399,
+          "es": 3048,
+          "de": 3192,
+          "it": 2837,
+          "pt": 2758,
+          "nl": 2018,
+          "pl": 3107,
+          "da": 1995,
+          "sv": 2081
+        }
+      },
+      {
+        "date": "2026-12-28",
         "lessons": {
           "fr": 3399,
           "es": 3048,
